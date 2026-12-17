@@ -33,11 +33,11 @@ classifiers = [
 
 [project.optional-dependencies]
 dev = [
-    "bump-my-version==1.8.7",
+    "bump-my-version==1.8.8",
     "mypy==2.4.1",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [project.scripts]
